@@ -16,6 +16,15 @@ public class Health : MonoBehaviour
         
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.gameObject.tag == "Kill")
+        {
+            HP = 0;
+            Dead();
+        }
+    }
+
     public void Dead()
     {
         DeathScreen.Play("DeathFadeIn");

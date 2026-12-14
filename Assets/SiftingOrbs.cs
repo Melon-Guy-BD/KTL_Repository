@@ -18,6 +18,7 @@ public class SiftingOrbs : MonoBehaviour
     [SerializeField] private Animator ThankYouSoMuchForPlayingMyGame;
     [SerializeField] private AudioSource Absorb;
     [SerializeField] private AudioSource BigExplosion;
+    [SerializeField] private bool sifting;
     void Start()
     {
         
@@ -47,7 +48,8 @@ public class SiftingOrbs : MonoBehaviour
 
     private IEnumerator SortOrbs()
     {
-        if(EC.OrbCount > 0)
+        sifting = true;
+        if (EC.OrbCount > 0)
         {
             var e = EC.OrbCount;
             for (int i = 0; i < e; i++)
@@ -56,6 +58,7 @@ public class SiftingOrbs : MonoBehaviour
                 yield return new WaitForSeconds(0.3f + (i * 0.01f));
             }
         }
+        sifting = false;
     }
     private void SortOrb()
     {
@@ -86,7 +89,10 @@ public class SiftingOrbs : MonoBehaviour
         {
             if(collision is BoxCollider2D)
             {
-                StartCoroutine(SortOrbs());
+                if(!sifting)
+                {
+                    StartCoroutine(SortOrbs());
+                }
             }
         }
     }

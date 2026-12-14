@@ -19,6 +19,7 @@ TagManager:
   - Explosion
   - Hitsfx
   - Absorb
+  - Kill
   layers:
   - Default
   - TransparentFX
