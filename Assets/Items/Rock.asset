@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ce620af1448ba48aa7e78cba7ee026, type: 3}
+  m_Name: Rock
+  m_EditorClassIdentifier: 
+  ItemSprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  PhysicalItem: {fileID: 4352526444040517318, guid: b70e15f4edfd50d429515302cd0f9ab8, type: 3}
+  ItemPlaceHolder: {fileID: 4352526444040517318, guid: a18cdd1a48d3a2446a0fd46f46a4857f, type: 3}
+  Damage: 0
